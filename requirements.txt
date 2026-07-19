@@ -1,1 +1,1 @@
-# No external libraries needed for serving the obfuscated code.
+Flask==2.3.3
