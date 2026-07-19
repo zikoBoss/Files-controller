@@ -1,7 +1,8 @@
 {
-  "functions": {
-    "api/health. py": {
-      "runtime": "python3.9"
+  "builds": [
+    {
+      "src": "api/health.py",
+      "use": "@vercel/python"
     }
-  }
+  ]
 }
